@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Biblioteca UniFECAF — One Page</title>
+  <meta name="description" content="Site one-page da Biblioteca UniFECAF com navegação por seções.">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Início Biblioteca UniFECAF">
+        <img src="unifecaf-logo.png" alt="UniFECAF" widith="28" height="28">
+        <span class="brand-name">Biblioteca <strong>UniFECAF</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#livros">Livros</a></li>
+          <li><a href="#unidades">Unidades</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>A sua biblioteca online</h1>
+          <p>Acesse livros digitais, pesquise por título, autor ou assunto e descubra novas leituras.</p>
+          <form class="searchbar" action="#livros" method="get" role="search" aria-label="Busca no catálogo">
+            <label class="sr-only" for="q">Buscar livros</label>
+            <input id="q" name="q" type="search" placeholder="Buscar por título, autor ou assunto…" />
+            <button type="submit" class="btn">Pesquisar</button>
+          </form>
+          <ul class="hero-badges" aria-label="Destaques">
+            <li>+10k títulos</li><li>Acesso 24/7</li><li>Dispositivos móveis</li>
+          </ul>
+        </div>
+        <figure class="hero-art" aria-hidden="true"></figure>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section contact-band">
+      <div class="container section">
+        <header class="section-head">
+          <h2>Sobre a nossa biblioteca</h2>
+        </header>
+
+        <div class="features">
+          <article class="feature">
+            <h3>Curadoria Acadêmica</h3>
+            <p>Acervo selecionado por docentes e bibliotecários, com foco em cursos da instituição.</p>
+          </article>
+          <article class="feature">
+            <h3>Acessibilidade</h3>
+            <p>HTML semântico, contraste adequado, navegação por teclado e leitores de tela.</p>
+          </article>
+          <article class="feature">
+            <h3>Disponibilidade</h3>
+            <p>Plataforma responsiva e rápida, disponível 24/7 em qualquer dispositivo.</p>
+          </article>
+        </div>
+
+        <div class="icons-row" aria-label="Atalhos">
+          <div class="icon-pill"><span aria-hidden="true">📚</span></div>
+          <div class="icon-pill"><span aria-hidden="true">🔎</span></div>
+          <div class="icon-pill"><span aria-hidden="true">🧑‍🎓</span></div>
+          <div class="icon-pill"><span aria-hidden="true">♿</span></div>
+          <div class="icon-pill"><span aria-hidden="true">⚡</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEPARADOR COM IMAGEM -->
+    <section class="section">
+      <div class="container">
+        <div class="separator-banner" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- LIVROS -->
+    <section id="livros" class="section container">
+      <header class="section-head">
+        <h2>Nossos livros</h2>
+      </header>
+
+      <div class="grid grid-cards">
+        <!-- 6 cards para lembrar o protótipo 3x2 -->
+        <article class="card">
+          <a class="card-media" href="#livros"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=400&auto=format&fit=crop&q=60" alt="Capa de programação"></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#livros">Algoritmos em Ação</a></h3>
+            <p class="card-sub">Ana Prado • 2023</p>
+            <p class="card-desc">Estruturas de dados com exercícios guiados.</p>
+            <div class="card-cta"><a class="btn btn-secondary" href="#contato">Solicitar</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-media" href="#livros"><img src="https://images.unsplash.com/photo-1526318472351-c75fcf070305?w=400&auto=format&fit=crop&q=60" alt="Capa de UX"></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#livros">UX para Humanos</a></h3>
+            <p class="card-sub">Bruno Maia • 2022</p>
+            <p class="card-desc">Pesquisa com usuários e padrões de navegação.</p>
+            <div class="card-cta"><a class="btn btn-secondary" href="#contato">Solicitar</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-media" href="#livros"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=400&auto=format&fit=crop&q=60" alt="Capa de Data Science"></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#livros">Fundamentos de Data Science</a></h3>
+            <p class="card-sub">Carla Nunes • 2024</p>
+            <p class="card-desc">Do pré-processamento a modelos clássicos.</p>
+            <div class="card-cta"><a class="btn btn-secondary" href="#contato">Solicitar</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-media" href="#livros"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=400&auto=format&fit=crop&q=60" alt="Capa de Banco de Dados"></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#livros">Banco de Dados Moderno</a></h3>
+            <p class="card-sub">L. Carvalho • 2024</p>
+            <p class="card-desc">Modelagem, SQL e práticas de desempenho.</p>
+            <div class="card-cta"><a class="btn btn-secondary" href="#contato">Solicitar</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-media" href="#livros"><img src="https://images.unsplash.com/photo-1524578271613-d550eacf6090?w=400&auto=format&fit=crop&q=60" alt="Capa de Front-end"></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#livros">Front-end Responsivo</a></h3>
+            <p class="card-sub">M. Azevedo • 2023</p>
+            <p class="card-desc">Mobile-first com Flexbox e Grid.</p>
+            <div class="card-cta"><a class="btn btn-secondary" href="#contato">Solicitar</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <a class="card-media" href="#livros"><img src="https://images.unsplash.com/photo-1457694587812-e8bf29a43845?w=400&auto=format&fit=crop&q=60" alt="Capa de Redes"></a>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#livros">Redes de Computadores</a></h3>
+            <p class="card-sub">Eduardo Lima • 2021</p>
+            <p class="card-desc">Protocolos, roteamento e segurança.</p>
+            <div class="card-cta"><a class="btn btn-secondary" href="#contato">Solicitar</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- UNIDADES (blocos alternados imagem/texto) -->
+    <section id="unidades" class="section contact-band">
+      <div class="container section">
+        <header class="section-head">
+          <h2>As Unidades</h2>
+        </header>
+
+        <div class="units">
+          <article class="unit">
+            <div class="img" style="background-image:url(unidade1.png)"></div>
+            <div>
+              <h3>Unidade 1</h3>
+              <p>Espaço de estudo com cabines, empréstimo de notebooks e área de leitura silenciosa.</p>
+            </div>
+          </article>
+
+          <article class="unit">
+            <div>
+              <h3>Unidade 2</h3>
+              <p>Acervo técnico e laboratórios com acesso a bases digitais e rede acadêmica.</p>
+            </div>
+            <div class="img" style="background-image:url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1200&auto=format&fit=crop&q=60')"></div>
+          </article>
+
+          <article class="unit">
+            <div class="img" style="background-image:url(Unidade3.png)"></div>
+            <div>
+              <h3>Unidade 3</h3>
+              <p>Ambiente colaborativo para grupos, eventos e oficinas de produção científica.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO (faixa final com formulário + card lateral) -->
+    <section id="contato" class="section contact-band">
+      <div class="container contact-grid section">
+        <div>
+          <header class="section-head"><h2>Contato</h2></header>
+          <form class="form" action="#" method="post">
+            <label>
+              <span class="lbl">Nome</span>
+              <input type="text" name="nome" placeholder="Seu nome completo" required>
+            </label>
+            <label>
+              <span class="lbl">E-mail</span>
+              <input type="email" name="email" placeholder="voce@unifecaf.edu.br" required>
+            </label>
+            <label class="grow">
+              <span class="lbl">Mensagem</span>
+              <textarea name="mensagem" rows="6" placeholder="Como podemos ajudar?" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn">Enviar</button>
+              <button type="reset" class="btn btn-secondary">Limpar</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-card">
+          <h3>Atendimento</h3>
+          <p class="muted">Seg–Sex, 8h–21h • Sáb, 8h–13h</p>
+          <p>Av. Exemplo, 123 – Campus UniFECAF</p>
+          <p><strong>E-mail:</strong> biblioteca@unifecaf.edu.br</p>
+          <p><strong>WhatsApp:</strong> (11) 99999-0000</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-copy">
+      <small>&copy; 2025 UniFECAF — Biblioteca Virtual • <a href="#inicio">Voltar ao topo</a></small>
+    </div>
+  </footer>
+</body>
+</html>
